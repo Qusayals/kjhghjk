@@ -1,0 +1,30 @@
+body {
+    min-height: 800px;
+    display: flex;
+    place-content: center;
+    border: 1px solid black;
+ gap: 20px;   
+ 
+}
+.box {
+    
+    flex-grow: 1;
+    min-width: 100px;
+    display: flex;
+    height: 200px;
+    width: 200px;
+    background-color: hsl(213, 100%, 50%);
+    font-size:40px ;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.box:hover{
+    transform: translatex(2px);
+    transition: 0.3s;
+}
+@media (max-width:575px) {
+    body {
+        flex-wrap: wrap;
+    }
+}
